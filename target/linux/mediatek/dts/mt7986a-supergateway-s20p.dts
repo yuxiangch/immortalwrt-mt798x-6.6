@@ -36,6 +36,7 @@
 		nvmem-cell-names = "mac-address";
 		phy-mode = "2500base-x";
 		phy-handle = <&phy7>;
+		label = "wan";
 	};
 
 	mdio: mdio-bus {
